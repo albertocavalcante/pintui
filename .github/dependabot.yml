@@ -11,6 +11,8 @@ updates:
       - "dependencies"
       - "rust"
     open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
 
   # GitHub Actions
   - package-ecosystem: "github-actions"
@@ -23,3 +25,5 @@ updates:
       - "dependencies"
       - "ci"
     open-pull-requests-limit: 3
+    cooldown:
+      default-days: 7
